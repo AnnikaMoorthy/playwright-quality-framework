@@ -1,0 +1,22 @@
+{
+  "name": "playwright-quality-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnnikaMoorthy/playwright-quality-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AnnikaMoorthy/playwright-quality-framework/issues"
+  },
+  "homepage": "https://github.com/AnnikaMoorthy/playwright-quality-framework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
